@@ -1,0 +1,152 @@
+{
+  "crmCommit": "76d84156b75ab360eb77ee5d309c52a1ed409ddc",
+  "entries": [
+    {
+      "copy": "lib/crm/people.ts",
+      "originals": [
+        {
+          "path": "lib/people/service.ts",
+          "sha256": "648da8091763eee18198865e885c7e860fb1b750d9c3c31b3909fdc10e91c371"
+        },
+        {
+          "path": "lib/people/duplicate-review.ts",
+          "sha256": "63d5b94fc50ee668616bca46c91408de1a014c5f09dfbd302a437c71b46c80ca"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/phone.ts",
+      "originals": [
+        {
+          "path": "lib/format/phone.ts",
+          "sha256": "54430d0204070aa28a5afc846560544a5e649aab624af3e76bc27255373a1d8a"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/seats.ts",
+      "originals": [
+        {
+          "path": "lib/classes/seats.ts",
+          "sha256": "ebf6f535e47983168f86bc65197648de40425fb9db175fa382ea66b570c33f5c"
+        },
+        {
+          "path": "lib/payments/service.ts",
+          "sha256": "98527c4e029ce4936230e51de16ca8daa76f4c0dcf5d3b92c4f33571b332c6c7"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/deadline.ts",
+      "originals": [
+        {
+          "path": "lib/enquiries/deadline.ts",
+          "sha256": "8501187e850079306c5c569b282eaea7b26e2d16877477407a9a02c7385990da"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/leads.ts",
+      "originals": [
+        {
+          "path": "lib/public/leads.ts",
+          "sha256": "d45a24b62e1a02c1fa75f6aebc2d2ebb4791a9a764b00bef18035f12b3b17b54"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/salesprocess-ids.ts",
+      "originals": [
+        {
+          "path": "lib/import/salesprocess-enrolments.ts",
+          "sha256": "0599ec6575433c9bcbf585d3bc2a4f6fa7a8a1ab94fe1f216adb4b67db4e78bf"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/status-rules.ts",
+      "originals": [
+        {
+          "path": "lib/enrolments/status-rules.ts",
+          "sha256": "9cc945ff851edda4ed4b598630a8fdc5fa4ff63e0beb9489d1256c72ecf766c8"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/lead-schema.ts",
+      "originals": [
+        {
+          "path": "lib/validation/public.ts",
+          "sha256": "3146e1fbfef34f22debe24eabb4b2c40bfc0cef2eda0ddb0e4f2e1ed344f674a"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/events.ts",
+      "originals": [
+        {
+          "path": "lib/events/raise.ts",
+          "sha256": "b0b9071bfa6b85eeb696353ec256df89bc3ec1719c688a846eacdc02181f2a6c"
+        },
+        {
+          "path": "lib/events/types.ts",
+          "sha256": "66bec48fd6927ff141f9ea8e53df4611d5d5ab4cb7c35c56c7e019a93a362c64"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/email.ts",
+      "originals": [
+        {
+          "path": "lib/format/email.ts",
+          "sha256": "1559216b0109dbe1b6cebee0315df4560f138905e78c6ec1ea55c69d45ff2421"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/dedupe.ts",
+      "originals": [
+        {
+          "path": "lib/people/dedupe.ts",
+          "sha256": "ed4a8981d53ca391f135171297aff678eff0d36913977c5257b25173d9707cdc"
+        }
+      ]
+    },
+    {
+      "copy": "lib/crm/attribution.ts",
+      "originals": [
+        {
+          "path": "app/(public)/attribution.ts",
+          "sha256": "1c51b11875e865a23e85e461f24bf024bea0c993ad614e15cdfdf4a0a569859c"
+        }
+      ]
+    },
+    {
+      "copy": "lib/auth/sign-in.ts",
+      "originals": [
+        {
+          "path": "lib/auth/sign-in.ts",
+          "sha256": "a0dbbfb1133fece58fa1c921c9cae6abda5b0c379e3ffd963a34bf4663c5ecbf"
+        }
+      ]
+    },
+    {
+      "copy": "lib/api/errors.ts",
+      "originals": [
+        {
+          "path": "lib/api/errors.ts",
+          "sha256": "a385aef9a9b4c5f91be4601cfa342e2bd2278085ba8461e52e5bf30e2d749162"
+        }
+      ]
+    },
+    {
+      "copy": "lib/audit.ts",
+      "originals": [
+        {
+          "path": "lib/audit.ts",
+          "sha256": "eaa490adf473545e5c6290a6f1458c5e48c2cc46e0985ae3475db36c52898e07"
+        }
+      ]
+    }
+  ]
+}

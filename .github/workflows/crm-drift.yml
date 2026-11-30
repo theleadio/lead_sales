@@ -1,0 +1,40 @@
+# Weekly check that the hand-kept copies of lead_crm rules (lib/crm and a few
+# other files, see lib/crm/sources.json) are still in step with lead_crm.
+# Read-only. Fails when a lead_crm original changed since its fingerprint.
+#
+# Needs a secret in this repo: CRM_READ_TOKEN, a token that can read the
+# lead_crm repository's contents. Without it the job skips, like the other
+# scheduled jobs here. Nothing is printed except file paths.
+name: crm-drift
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # Monday 09:00 MYT
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CRM_READ_TOKEN: ${{ secrets.CRM_READ_TOKEN }}
+    steps:
+      - name: Skip until configured
+        if: env.CRM_READ_TOKEN == ''
+        run: echo "CRM_READ_TOKEN is not set; skipping."
+      - uses: actions/checkout@v4
+        if: env.CRM_READ_TOKEN != ''
+      - uses: actions/checkout@v4
+        if: env.CRM_READ_TOKEN != ''
+        with:
+          repository: theleadio/lead_crm
+          token: ${{ secrets.CRM_READ_TOKEN }}
+          path: lead_crm
+      - uses: actions/setup-node@v4
+        if: env.CRM_READ_TOKEN != ''
+        with: { node-version: 24 }
+      - if: env.CRM_READ_TOKEN != ''
+        run: node scripts/check-crm-drift.ts --crm lead_crm
